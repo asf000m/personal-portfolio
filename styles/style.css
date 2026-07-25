@@ -1,0 +1,128 @@
+/* VARIABLES */
+:root {
+  --font: "Roboto";
+  --primary-color: dimgray;
+  --secondary-color: black;
+}
+
+
+header,
+main,
+footer,
+section {
+  /* min-width: 576px; */
+  /* margin: 0.66rem 0.1rem; */
+  padding: 0.66rem 0.33rem;
+  font-family: var(--font);
+  border-bottom: 1px solid lightgray;
+}
+
+
+/* LINKS -------------------------------------------------- */
+
+.links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 0;
+  list-style: none;
+}
+
+.link {
+  display: inline-block;
+
+  margin: 0.25rem 0;
+  padding: 0.25rem 1rem;
+
+  text-decoration: none;
+
+  color: dimgray;
+  outline: 1px solid lightgray;
+
+  &:hover {
+    background-color: lightgray;
+  }
+}
+
+
+/* HEADER -------------------------------------------------- */
+
+.page-title,
+.page-subtitle,
+.page-description {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.page-subtitle {
+  margin-top: 2rem;
+  font-size: 1.5rem;
+}
+
+
+/* NAVIGATION */
+
+.navigation {  
+  .links {
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 2rem;
+  }
+}
+
+
+/* MAIN -------------------------------------------------- */
+
+.section-title {
+  margin: 0.66rem 0;
+  font-family: var(--font);
+  font-size: 1.3rem;
+  text-align: center;
+  color: var(--primary-color);
+}
+
+
+/* PROJECTS -------------------------------------------------- */
+
+#projects {
+  text-align: center;
+
+  .links li,
+  .link {
+    min-width: 80%;
+  }
+}
+
+
+/* EDUCATION -------------------------------------------------- */
+#education {
+  li {
+    margin-left: 1.5rem;
+    padding-left: 0.33rem;
+    list-style: disc;
+  }
+}
+
+
+/* WORK EXPERIENCE -------------------------------------------------- */
+
+.experience {
+  padding: 1rem;
+  background-color: #f0f0f0;
+
+  .link {
+    font-size: 0.75rem;
+  }
+}
+
+
+/* FOOTER -------------------------------------------------- */
+
+footer {
+  font-family: 'Roboto';
+  font-size: 0.75rem;
+  /* font-weight: bold; */
+  text-align: center;
+}
+
